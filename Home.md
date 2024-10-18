@@ -55,9 +55,25 @@ Creado por <ubicar su usuario de github>
 ![image](https://github.com/user-attachments/assets/d095c3a8-ebe1-49cc-a6d7-3b40c0c675e0)
 11.Ejecutar el comando
 git add .
-
 En esta circunstacia el comando git add sería opcional; pues, no hay archivos nuevos que gestionar, solo archivos modificados.
 
 ![image](https://github.com/user-attachments/assets/ac385bc3-fd39-4b0a-acfc-550de9b81e17)
+
+12.Ejecutar el comando
+
+git commit -a -m "segundo commit"
+
+
+![image](https://github.com/user-attachments/assets/26ade8c9-5cac-43f5-b688-538eb33eb6d6)
+
+13.  Ejecutar el comando
+git push
+![image](https://github.com/user-attachments/assets/65cc44e8-bdf4-4c21-aedf-735621fbfe45)
+
+14.  Verificar que el repositorio en su cuenta de github esté actualizado
+
+![image](https://github.com/user-attachments/assets/b29ac9bd-f4f2-4eb3-9fe2-6103f37aae01)
+
+
 
 
