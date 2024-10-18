@@ -16,9 +16,7 @@ System.out.println("Ejemplo básico de Java Versionado a través de Git Manejado
 4.    Regresar al git-bash (verificar que estemos dentro de la carpeta clonada, pwd)
 ![image](https://github.com/user-attachments/assets/5c2299fa-b8f8-4adf-b3c7-f3a3dc6e7f80)
 5.    Ejecutar el comando
-
 git status
-
 Analizar la salida en consola
 ![image](https://github.com/user-attachments/assets/ff6eb474-af18-40f3-83b7-58b3590f50b7)
 6.    Ejecutar el comando
@@ -30,13 +28,12 @@ git add
 git commit -a -m "primer commit"
 ![image](https://github.com/user-attachments/assets/e04e9eab-bbd9-4762-b7b0-cdf2a0f0c76d)
 8.    Ejecutar el comando
-
 git push
-
 Es posible que deba usar el proceso de autenticación con el token (creado previamente)
 ![image](https://github.com/user-attachments/assets/6c765397-caa3-4bce-a207-f5fe51644c4c)
 9.    Verificar que el repositorio en su cuenta de GitHub esté actualizado; en caso de no estar actualizado, debe revisar los casos previos.
 ![image](https://github.com/user-attachments/assets/09a5f920-57d3-409f-9392-0753f46a9b30)
+
 10.   Modificar la clase de Java creada en el proyecto de Netbeans, con el siguiente texto, para que se muestre cuando se ejecute el programa:
 
 Ejemplo de Java
@@ -45,7 +42,6 @@ Versionado a través de Git
 Creado por <ubicar su usuario de github>
 ![image](https://github.com/user-attachments/assets/d095c3a8-ebe1-49cc-a6d7-3b40c0c675e0)
 11.Ejecutar el comando
-
 git add .
 
 En esta circunstacia el comando git add sería opcional; pues, no hay archivos nuevos que gestionar, solo archivos modificados.
